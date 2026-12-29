@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "gameId": "dm0x8ltdhjid",
-  "title": "無題のゲーム",
+  "title": "プリン、にげる",
   "versionId": "bc40cb64-c9f2-4ff8-870c-1978f65ebcf2",
-  "snapshotAt": "2026-12-29T04:25:09.239Z",
+  "snapshotAt": "2026-12-29T04:31:39.118Z",
   "playUrl": "https://gcn-play.com/play/dm0x8ltdhjid",
   "files": [
     {
       "path": "README.md",
       "mime": "text/markdown; charset=utf-8",
-      "bytes": 1868,
-      "sha256": "aa5d363731931df45a08b152be922daffc5ff487691cbcbc3b1defb20b066ef4"
+      "bytes": 1871,
+      "sha256": "16e8a1a4be8bf5dfc2f29fbdf2ef3c79efde0897ad0244e900a17253c598a2e0"
     },
     {
       "path": "index.html",

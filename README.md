@@ -1,4 +1,4 @@
-# 無題のゲーム
+# プリン、にげる
 
 ▶ 遊ぶ: https://gcn-play.com/play/dm0x8ltdhjid
 （このゲームが公開されていない間、上の URL は開けません）
