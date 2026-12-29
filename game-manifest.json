@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "gameId": "dm0x8ltdhjid",
+  "title": "無題のゲーム",
+  "versionId": "bc40cb64-c9f2-4ff8-870c-1978f65ebcf2",
+  "snapshotAt": "2026-12-29T04:25:09.239Z",
+  "playUrl": "https://gcn-play.com/play/dm0x8ltdhjid",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1868,
+      "sha256": "aa5d363731931df45a08b152be922daffc5ff487691cbcbc3b1defb20b066ef4"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 3499951,
+      "sha256": "90be390b584644630516face231c2f169fe4514aa36dc52c3ce92fc9a305619f"
+    },
+    {
+      "path": "assets/music/chase.wav",
+      "mime": "audio/wav",
+      "bytes": 1984544,
+      "sha256": "e26f21d4eaa4b72eceeeb7e2bce88573adfea4ef1448ba46ada5b8b5bf08864b"
+    },
+    {
+      "path": "assets/sfx/door.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "aeaa410ab6d01f3d657cfee1eb39db81572764f40ffd132d11298efd40966138"
+    },
+    {
+      "path": "assets/sfx/plea.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 29325,
+      "sha256": "5e6c8e53ddc6100e438d005f8bc27572a0b19c2e4d384ae83c798f66483a47f4"
+    },
+    {
+      "path": "assets/sfx/safe.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 33165,
+      "sha256": "584c6f01c08b99753465c2dd1756f57671548afef3e09f1fc7eed5e6fc8c772f"
+    },
+    {
+      "path": "assets/sfx/scoop.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "f9eae01b4cf814382b3c0fe33904fa5d4ca551a9b5cc5d95ad2f4f5019700af0"
+    },
+    {
+      "path": "assets/sfx/wobble.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "f5867c00dc0e0d1094bf2f9ce8410a3e47d3916a1e3b0434175491ce970b9399"
+    }
+  ],
+  "skipped": []
+}
